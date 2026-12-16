@@ -5,3 +5,5 @@
 - [ui-composition](ui-composition.md) — Read when choosing UI components, page composition, visual tokens, or custom interface boundaries.
 - [dependency-versions](dependency-versions.md) — Read when upgrading dependencies, pinning versions, or wondering why TypeScript stays on 6.x.
 - [skill-installation](skill-installation.md) — Read when installing, updating, or editing project skills, or wondering why `.claude/skills` holds copies instead of symlinks.
+- [page-fetching](page-fetching.md) — Read when changing how the server fetches or extracts a page, SSRF guards, fetch limits, rate limiting, or what the service stores.
+- [llm-export](llm-export.md) — Read when changing ChatGPT·Claude hand-off, the `?q=` length limit, the clipboard fallback, or where the prompt is attached.
