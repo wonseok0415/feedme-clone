@@ -42,6 +42,9 @@ function isBlockedIpv6(address: string): boolean {
     return true;
   }
 
+  // ::a.b.c.d 형태(IPv4 호환)와 NAT64(64:ff9b::/96)는 IPv4를 품고 있으므로 통째로 차단한다.
+  if (/^::[0-9a-f:.]+$/.test(lower) || lower.startsWith("64:ff9b:")) return true;
+
   const first = parseInt(lower.split(":")[0] || "0", 16);
   return (
     (first & 0xfe00) === 0xfc00 || // fc00::/7 고유 로컬

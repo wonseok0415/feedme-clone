@@ -21,6 +21,8 @@ describe("isBlockedIp", () => {
     "::ffff:127.0.0.1",
     "::ffff:7f00:1",
     "::ffff:10.0.0.1",
+    "::7f00:1",
+    "64:ff9b::7f00:1",
   ])("%s 는 차단한다", (ip) => {
     expect(isBlockedIp(ip)).toBe(true);
   });
